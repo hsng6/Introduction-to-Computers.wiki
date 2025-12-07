@@ -32,11 +32,10 @@
 
 ### 2.5 B-3
 
-<img width="1012" height="39" alt="image" src="https://github.com/user-attachments/assets/0a815031-7773-4f72-9a36-f7a7f91799f0" />
+<img width="836" height="126" alt="image" src="https://github.com/user-attachments/assets/f6095017-8bf9-454e-8070-4d40eb212000" />
+
 
 ### 2.6 B-4
-
-<img width="742" height="280" alt="image" src="https://github.com/user-attachments/assets/2d46b82e-bfe5-48b0-a1c6-a8d11b5d04d3" />
 
 <img width="872" height="84" alt="image" src="https://github.com/user-attachments/assets/81f66324-1d83-4601-9a55-f4e5a01d0bba" />
 
