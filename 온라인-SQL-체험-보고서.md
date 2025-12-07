@@ -1,18 +1,44 @@
 ## 1. 실습 환경
 
+<img width="1870" height="40" alt="image" src="https://github.com/user-attachments/assets/c038c6b2-51b3-49aa-a72f-436532217d5b" />
+
 ## 2. SQL 실행 결과
 
 ### 2.1 A-1
 
+<img width="786" height="288" alt="image" src="https://github.com/user-attachments/assets/bb9ba17c-ecfc-4316-8bad-1d1ff42b112b" />
+
+<img width="957" height="208" alt="image" src="https://github.com/user-attachments/assets/9d7d346b-1303-4fed-bc8a-c2f79db71e19" />
+
 ### 2.2 A-2
+
+<img width="1111" height="411" alt="image" src="https://github.com/user-attachments/assets/793a2673-2575-471b-a7b6-d28168e5d8b8" />
+
+<img width="1075" height="95" alt="image" src="https://github.com/user-attachments/assets/63c6eac3-1778-453e-aa18-2e6ff6393081" />
 
 ### 2.3 B-1
 
+<img width="1116" height="303" alt="image" src="https://github.com/user-attachments/assets/766abd21-347a-4880-8dc4-4f7a7386ed0d" />
+
+<img width="1010" height="123" alt="image" src="https://github.com/user-attachments/assets/8d18c97b-5e55-4a3c-a6e4-7d01b4ef29a1" />
+
+
 ### 2.4 B-2
+
+<img width="652" height="182" alt="image" src="https://github.com/user-attachments/assets/b8153fcc-17ae-4e98-972a-0066582989b9" />
+
+<img width="1025" height="127" alt="image" src="https://github.com/user-attachments/assets/4f4f813f-29c4-4ba9-b38b-62715503a673" />
+
 
 ### 2.5 B-3
 
+<img width="1012" height="39" alt="image" src="https://github.com/user-attachments/assets/0a815031-7773-4f72-9a36-f7a7f91799f0" />
+
 ### 2.6 B-4
+
+<img width="742" height="280" alt="image" src="https://github.com/user-attachments/assets/2d46b82e-bfe5-48b0-a1c6-a8d11b5d04d3" />
+
+<img width="1056" height="100" alt="image" src="https://github.com/user-attachments/assets/22fe219d-25c2-4194-84f8-82f1df7a9ba2" />
 
 ## 3. 개념정리
 
