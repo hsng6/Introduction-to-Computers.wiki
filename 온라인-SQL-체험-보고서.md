@@ -38,7 +38,7 @@
 
 <img width="742" height="280" alt="image" src="https://github.com/user-attachments/assets/2d46b82e-bfe5-48b0-a1c6-a8d11b5d04d3" />
 
-<img width="1056" height="100" alt="image" src="https://github.com/user-attachments/assets/22fe219d-25c2-4194-84f8-82f1df7a9ba2" />
+<img width="872" height="84" alt="image" src="https://github.com/user-attachments/assets/81f66324-1d83-4601-9a55-f4e5a01d0bba" />
 
 ## 3. 개념정리
 
